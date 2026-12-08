@@ -1,0 +1,9 @@
+name: sh-v5at1d8f60
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# vjc6-1e16
