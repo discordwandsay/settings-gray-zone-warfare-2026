@@ -1,0 +1,5 @@
+# settings-gray-zone-warfare-2026 gems (build v5at-1d8f60)
+source "https://rubygems.org"
+
+gem "rspec"
+# 4met-c0be
